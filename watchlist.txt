@@ -1,0 +1,36 @@
+# Forward Factor Scanner - Sample Watchlist
+# Add tickers one per line
+# Lines starting with # are ignored
+
+# Tech mega-caps
+AAPL
+MSFT
+NVDA
+TSLA
+AMD
+
+# Cloud / SaaS
+SNOW
+CRM
+NOW
+DDOG
+
+# Semis
+MU
+AVGO
+QCOM
+
+# Retail / Consumer
+AMZN
+COST
+WMT
+
+# Financials
+JPM
+GS
+V
+
+# ETFs (options heavy)
+SPY
+QQQ
+IWM

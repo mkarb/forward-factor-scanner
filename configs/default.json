@@ -1,0 +1,49 @@
+{
+  "description": "Forward Factor Scanner - Default Configuration",
+  
+  "timeframes": {
+    "30_60": {
+      "t1_dte": 30,
+      "t2_dte": 60,
+      "t1_buffer": 15,
+      "t2_buffer": 20
+    },
+    "30_90": {
+      "t1_dte": 30,
+      "t2_dte": 90,
+      "t1_buffer": 15,
+      "t2_buffer": 25
+    },
+    "60_90": {
+      "t1_dte": 60,
+      "t2_dte": 90,
+      "t1_buffer": 20,
+      "t2_buffer": 25
+    }
+  },
+  
+  "t1_dte": 30,
+  "t2_dte": 60,
+  "t1_buffer": 15,
+  "t2_buffer": 20,
+  
+  "ff_threshold": 0.20,
+  
+  "validation": {
+    "iv_rank_threshold": 50,
+    "iv_hv_ratio_threshold": 1.2,
+    "max_spread_pct": 5.0,
+    "min_score_for_trade": 5
+  },
+  
+  "liquidity": {
+    "min_volume": 10,
+    "min_open_interest": 100
+  },
+  
+  "output": {
+    "save_csv": true,
+    "save_json": true,
+    "output_dir": "output"
+  }
+}
